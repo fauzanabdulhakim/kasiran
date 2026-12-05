@@ -1,0 +1,7 @@
+# Salin file ini menjadi `android/key.properties` untuk build rilis Android.
+# JANGAN PERNAH meng-commit file `android/key.properties` atau file `*.jks` ke Git!
+
+storePassword=GANTI_DENGAN_STORE_PASSWORD_ANDA
+keyPassword=GANTI_DENGAN_KEY_PASSWORD_ANDA
+keyAlias=kasiran
+storeFile=kasiran-release-key.jks

@@ -1,0 +1,81 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio & Gradle build artifacts
+/android/build/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Environment & Secrets (KEAMANAN - JANGAN PERNAH COMMIT!)
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+*.pepk
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+firebase_options.dart
+**/firebase_options.dart
+firebase-debug.log
+
+# Android Keystore (KEAMANAN - JANGAN PERNAH COMMIT!)
+*.jks
+*.keystore
+key.properties
+/android/key.properties
+/android/app/*.jks
+/android/app/*.keystore
+
+# Tooling & Agent Lokal (tidak dipublikasikan ke repo publik)
+.agents/
+.claude/
+.commandcode/
+.hermes/
+AGENTS.md
+skills-lock.json
+docs/agents/
+docs/marketing/

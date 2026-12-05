@@ -1,0 +1,45 @@
+{
+  "name": "Kasiran POS - Aplikasi Kasir Gratis Offline UMKM",
+  "short_name": "Kasiran POS",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#246FAA",
+  "theme_color": "#246FAA",
+  "description": "Aplikasi kasir POS gratis dan offline untuk UMKM, warung, kafe, dan toko retail. Dukung scan barcode, cetak struk thermal Bluetooth 58mm/80mm, manajemen stok, member, dan pembukuan keuangan.",
+  "orientation": "any",
+  "categories": ["business", "finance", "productivity"],
+  "prefer_related_applications": true,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.zantech.kasiran&pcampaignid=web_share",
+      "id": "com.zantech.kasiran"
+    }
+  ],
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

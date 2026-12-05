@@ -1,0 +1,16 @@
+/build/
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Jangan pernah publikasikan keystore & konfigurasi rahasia
+key.properties
+**/*.keystore
+**/*.jks
+**/*.pepk
+**/google-services.json
